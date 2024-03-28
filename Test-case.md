@@ -702,15 +702,12 @@
 
 -before
 ![TEST_009  매칭 조회 테스트 (실행 전 DB캡쳐)](https://github.com/OrangeVinyl/community/assets/155698895/0366c86d-ccdc-4d36-beb4-0dcb70d85848)
-
 <br/>
 - request
-
 ![TEST_009 매칭조회 테스트(실행 전](https://github.com/OrangeVinyl/community/assets/155698895/62879259-a1a9-4609-9085-6280386bb9b6)
 <br/>
 - response
 ![TEST_009  매칭 조회 테스트 (실행 후 Swagger Response body)](https://github.com/OrangeVinyl/community/assets/155698895/7ac83404-e184-4a5f-aa2f-14cb1886ae4d)
-
 <br/>
 - result
 
